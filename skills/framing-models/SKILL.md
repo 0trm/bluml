@@ -7,7 +7,7 @@ description: "Starts any product ML task. Frames the prediction problem before d
 
 A model earns its place only when it improves a decision the product already makes, by more than a rule would, at a cost someone has agreed to pay. Settle that before touching data, and write the answer down.
 
-With gallop installed, gallop's `routing-questions` and `building-models` run first; if they have not, run them first. They settle that the question is a model's, that the volume can validate one, which output it needs, and that it is not an uplift model, which gallop keeps. Start from the record below as usual; gallop's intake supplies the question in the requester's words and the trusted metric. A forecast made once for a plan also stays with gallop, and so does reading whether a launch moved anything (`launching-models` step 6).
+With gallop installed, gallop's `routing-questions` and `building-models` run first; if they have not, run them first. They settle that the question is a model's, that the volume can validate one, which output it needs, and that it is not an uplift model, which gallop keeps. Start from the record below as usual; gallop's route record supplies the question in the requester's words, the decision and who makes it, and the metric's trust status. A forecast made once for a plan also stays with gallop, and so does reading whether a launch moved anything (`launching-models` step 6).
 
 ## Start from the record
 
@@ -61,7 +61,7 @@ Connect the number training will move to the number the business cares about:
 
 For example: retention → share of orders arriving within the promised window → "where is my order" tickets → pinball loss at the 80th percentile on held-out orders. Training moves the bottom rung. If moving it cannot move the top, the objective is wrong; fix it here, not after launch. If the top rung is not measured today, instrument it before setting a target: a goal of 15% more clicks means nothing while nobody counts clicks.
 
-When stakeholders want different top rungs (conversion or revenue; this session or the customer's next year), do not optimize a blend nobody chose. The owner picks the rung the model is judged on and the period it is measured over; the others become guardrails. Write both down. With gallop installed, the rung the model is judged on must be `trusted` in gallop's metric registry; if it is not, `defining-metrics` comes first.
+When stakeholders want different top rungs (conversion or revenue; this session or the customer's next year), do not optimize a blend nobody chose. The owner picks the rung the model is judged on and the period it is measured over; the others become guardrails. Write both down. With gallop installed, the rung the model is judged on must be `trusted` on a date: by its line in the metric registry when the team keeps one, otherwise by a floor brief's filed result. If it is not, `defining-metrics` comes first.
 
 ## 5. Make the case
 
