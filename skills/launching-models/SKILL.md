@@ -62,7 +62,7 @@ Each step has an owner and a date. Expect each tenfold step in traffic to surfac
 
 ## 6. Design the online test before it starts
 
-With gallop installed, write the test plan with its `designing-experiments` instead of the list below. The primary metric is the product rung, which must be trusted in gallop's metric registry (if it is not, `defining-metrics` comes first), and the break-even gain, on the primary metric and without the latency line, since the test arm already runs at the real latency, is the X in its decision rule. The control is the current rule, never no rule at all, and when the decision runs continuously a small slice is never scored, as a permanent holdout. `reading-experiments` reads the result and `writing-reports` files it; the Launch section of `MODEL.md` links to the filed plan instead of writing its own decision rule.
+With gallop installed, write the test plan with its `designing-experiments` instead of the list below. The primary metric is the product rung, which must be `trusted` on a date, as `framing-models` step 4 asks (if it is not, `defining-metrics` comes first), and the break-even gain, on the primary metric and without the latency line, since the test arm already runs at the real latency, is the X in its decision rule. The control is the current rule, never no rule at all, and when the decision runs continuously a small slice is never scored, as a permanent holdout. `checking-results` reads the result against that plan and files it; the Launch section of `MODEL.md` links to the filed plan instead of writing its own decision rule.
 
 Write down, before the first user sees the model:
 
